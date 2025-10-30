@@ -1,0 +1,31 @@
+Dynamic Nursing Shift Scheduling Dashboard (Excel Project)
+
+This Excel project automates the process of creating, assigning, and summarizing nursing staff schedules.
+It models a real-world healthcare scheduling workflow, combining staff data, shift patterns, and automated monthly schedules into one interactive dashboard.
+
+Project Overview
+The workbook includes four main sheets:
+StaffDatabase – Contains staff details: ID, name, department, qualification, contact, and availability.
+ShiftPatterns – Defines shift templates with start time, end time, and break duration (Day, Evening, Night).
+MainSchedule (Monthly) – Dynamically generates all days of the selected month and allows assigning shifts per staff member using dropdown menus.
+Summary Sheet – Displays total shifts and details for any selected staff, updating automatically as filters or names change.
+
+Key Features
+Dynamic monthly date generation linked to selected year and month
+Automatic day-of-week labeling using Excel’s TEXT function
+Dropdown shift assignment connected to a centralized shift pattern list
+Multi-month stacking system for comparative or continuous scheduling
+Staff summary filtering powered by FILTER and IF logic
+Horizontal and vertical stacking support for reporting by month
+Scalable template duplication for all 12 months of the year
+
+Skills Demonstrated
+Excel | Data Validation | INDEX-MATCH | FILTER | DATE/TEXT Functions | Dynamic Scheduling | Healthcare Workforce Analytics
+
+Why It Matters
+Scheduling is one of the most complex operational tasks in healthcare.
+This project demonstrates how Excel can evolve into a smart scheduling system — automating date logic, staff assignments, and summaries — without external tools.
+It can be expanded for entire-year planning, shift load balancing, or payroll tracking.
+
+Created by: Shonda Holloway
+Repository: Dynamic Nursing Schedule Dashboard
